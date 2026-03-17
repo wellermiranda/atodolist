@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+
+# pnpm
+.pnpm-store/
+
+# builds
+dist/
+build/
+*.tsbuildinfo
+
+# logs
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# env (keep .env.example committed)
+.env
+.env.*
+!.env.example
+
+# Supabase local dev artifacts
+supabase/.temp/
+supabase/.branches/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+

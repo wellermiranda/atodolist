@@ -1,0 +1,8 @@
+project_id = "atodolist"
+
+[api]
+enabled = true
+
+[db]
+shadow_port = 54320
+
